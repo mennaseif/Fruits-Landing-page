@@ -1,0 +1,441 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.layer {
+    background-color: whitesmoke;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+ul {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+/*///////////////////////////////////////////////Navbar/////////////////////////////////////////////////////////////*/
+.navbar{
+  overflow: hidden;
+}
+
+.navbar .logo{
+   width: 30%;
+   float: left;
+}
+
+.navbar .logo img{
+    padding-right: 0;
+    padding-top:20px;
+}
+
+.navbar .logo h3{
+    margin-top: 20px;
+    padding: 20px;
+    padding-left:5px;
+    width: 76%;
+    float:right;
+}
+
+.navbar .navs{
+   width: 70%;
+   float: left;
+}
+
+.navbar .navs ul{
+    overflow: hidden;
+    float: right;
+}
+
+.navbar .navs ul img{
+    margin-top:35px;
+    width:4%;
+}
+
+.navbar .navs ul li{
+    float: left;
+    margin: 20px;
+    padding: 20px;
+}
+
+.navbar .navs ul li a:hover{
+   color:#ff5c34;
+}
+
+/*/////////////////////////////////////////////Home///////////////////////////////////////////////////////////////*/
+.home{
+    overflow: hidden;
+    margin-top: 50px;
+    height: 100vh;
+}
+
+.home .text{
+    float: left;
+    width:60%;
+}
+
+.home h1{
+    font-size:65px;
+    margin-bottom:40px;
+    margin-top: 30px;
+}
+
+.home p {
+  font-size:18px;
+  text-align:left;
+  width:75%;
+}
+
+.home .img{
+    width:40%;
+    float: left;
+}
+
+.home img {
+    width: 100%;
+}
+
+.home button{
+    border: none;
+    padding: 15px 28px;
+    color: white;
+    margin: 5px;
+    width:150px;
+}
+
+.home .btn1{
+    background-color:#ff5c34;
+}
+
+.home .btn2{
+    background-color: black;
+}
+/*////////////////////////////////////////////services/////////////////////////////////////////////////////*/
+.services{
+    width: 80%;
+    margin: auto;
+    height:80vh;
+}
+
+.services .text h2{
+    margin-top: 50px;
+}
+
+.services .text h2,
+.services .text  p{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.services .items {
+  width: 1035px;
+  margin: 50px auto;
+  overflow: hidden;
+  position: relative;
+}
+
+ .services .items .item{
+  float: left;
+  width: 325px;
+  height:40vh;
+  margin: 0 10px;
+  border: 1px solid #eee;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+  text-align: center;  
+}
+
+.services .items .item img{
+    width:15%;
+    margin-top:30px;
+}
+
+ .services .items .item:hover{
+  border-top: 5px solid #ff5722;
+ }
+
+ .services .items .item h4{
+    color:#ff5c34 ;
+    font-weight: 450;
+    margin: 20px;
+ }
+
+ .services .btn{
+    text-align: center;
+ }
+
+ .services button{
+    padding: 15px 28px;
+    color:white;
+    margin: 5px;
+    width:150px;
+    background-color:black;
+    cursor: pointer;
+}
+
+.services button:hover{
+    color:black;
+    background-color:white;
+}
+/*//////////////////////////////////////////////////fruits////////////////////////////////////////////////*/
+.fruits{
+    overflow:hidden;
+    width:67%;
+    margin: auto;
+}
+
+.fruits .text h2,
+ .fruits .text p{
+    text-align: center;
+    margin:10px;
+}
+
+ .fruits .fruit{
+    width:95%;
+    float: left;
+    height: 40vh;
+    margin-top:50px;
+    overflow: hidden;
+}
+
+ .fruits .fruit h3{
+    font-size: 30px;
+    font-weight: 400;
+    width: 55%;
+ }
+
+  .fruits .fruit p{
+    width:60%;
+    text-align:left;
+    margin: 0;
+    padding-top:20px;
+    font-size:15px;
+ }
+
+.fruits .fruit .img{
+    width:30%;
+    float:right;
+    position: relative;
+    bottom:30%;
+}
+
+.fruits .fruit .grapes .img img{
+  position: absolute;
+  top: 50%;
+  right: 0;
+  margin-top: -149px;
+  width: 152px;
+}
+
+.fruits .fruit .img img{
+      position: absolute;
+      top: 50%;
+      right: 0;
+      width: 50%;
+}
+
+.fruits button{
+    border: none;
+    padding: 15px 28px;
+    color: white;
+    margin: 5px;
+    width:150px;
+    background-color: black;
+    margin-top: 50px;
+}
+
+.fruits button:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+/*////////////////////////////////////////////////tasty///////////////////////////////////////////////////////*/
+.tasty{
+    background-image: url(images/tasty.png);
+    height: 400px;
+    background-size: cover;
+    position: relative;
+    margin-top:60px;
+}
+
+.tasty h1{
+    color:white;
+    text-align: center;
+    font-size:100px;
+    font-weight:1000px;
+    position: absolute;
+    top: 40%;
+    left: 20%;
+}
+/*///////////////////////////////////////////Testimonial///////////////////////////////////////////////////*/
+.testimonial{
+    width: 80%;
+    height: 100vh;
+    margin: auto;
+}
+.testimonial h2{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.testimonial h3{
+    text-align: center;
+    margin-top: 10px;
+    font-weight:400;
+    font-size:25px;
+}
+.testimonial p{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 200;
+    font-size:16px;
+}
+
+.testimonial .img{
+    margin-top: 50px;
+    text-align: center;
+}
+/*//////////////////////////////////////contact////////////////////////////////////////////////////////////////*/
+.contact{
+   width:80%;
+   margin: auto;
+  min-height: 400px;
+
+}
+
+.form-box{
+  float: left;
+  width:70%;
+  padding: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.contact h2{
+font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.form-box input, .form-box textarea {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-bottom: 2px solid #999;
+  outline: none;
+  font-size: 16px;
+}
+
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+.form-box button {
+  border: none;
+    padding:15px 10px;
+    color: white;
+    margin: 5px;
+    width:150px;
+    background-color:#ff5c34;
+   cursor: pointer;
+}
+
+/*//////////////////////////////////////////////////////end////////////////////////////////////////////////*/
+.end{
+  position: relative;
+  width:80%;
+  margin: auto;
+  padding: 40px;
+  box-sizing: border-box;
+  min-height: 250px;
+  overflow: hidden;
+  margin-bottom:30px;
+}
+
+.column{
+  width:10%;
+  float: left;
+  margin-right:12%;
+}
+
+.column h4 {
+  margin-bottom: 10px;
+  font-weight:500;
+  font-size: 20px;
+}
+
+.column p {
+  font-size:15px;
+  font-weight: 500;
+  color:#333;
+}
+
+/*//////////////////////////////////////////////follow///////////////////////////////////////////////////////*/
+.follow{
+  float: left;
+  margin-left: 30px;  
+}
+
+.follow h4{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.follow .icons{
+    margin-top: 10px;
+}
+
+.follow .icons a{
+    margin-right: 5px;
+}
+
+.follow .icons a img{
+    width:15%;
+    margin-bottom:15px;
+    margin-top:10px;
+}
+
+.follow p{
+    font-size: 22px;
+    margin-bottom:10px;
+}
+
+.follow input{
+    width:200px;
+    height:28px;
+}
+
+.follow button{
+    border: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: white;
+    margin-top: 10px;
+    width:120px;
+    height:30px;
+    background-color:#ff5c34;
+   cursor: pointer;
+
+}
+
+/*/////////////////////////////////////////footer//////////////////////////////*/
+.footer{
+    width: 100%;
+    height:7vh;
+    background-color:#a0a09e;
+}
+
+.footer p{
+    text-align: center;
+    padding-top:20px;
+}
